@@ -28,7 +28,3 @@ Enterprise-grade Supply Chain Optimization Platform (Microservice).
    ```
    This will start the API Gateway and Admin Dashboard concurrently (configured in root package.json).
 
-## Services
-- **Admin Dashboard**: http://localhost:5173
-- **API Gateway**: http://localhost:3000
-# hackTU
